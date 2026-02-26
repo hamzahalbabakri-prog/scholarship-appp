@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "title": "Global Excellence Scholarship",
+    "provider": "University of Oxford",
+    "location": "United Kingdom",
+    "amount": "Full Tuition + $15,000 Stipend",
+    "deadline": "2026-05-15",
+    "matchScore": 98,
+    "applyUrl": "https://example.com/apply",
+    "tags": ["Full Funding", "Postgraduate"]
+  },
+  {
+    "id": 2,
+    "title": "Tech Leaders Grant",
+    "provider": "Google Education",
+    "location": "Global",
+    "amount": "$10,000",
+    "deadline": "2026-04-01",
+    "matchScore": 85,
+    "applyUrl": "https://example.com/apply",
+    "tags": ["STEM", "Undergraduate"]
+  },
+  {
+    "id": 3,
+    "title": "International Merit Award",
+    "provider": "Stanford University",
+    "location": "USA",
+    "amount": "Partial Tuition (50%)",
+    "deadline": "2026-06-30",
+    "matchScore": 72,
+    "applyUrl": "https://example.com/apply",
+    "tags": ["Partial Funding", "Undergraduate"]
+  },
+  {
+    "id": 4,
+    "title": "Future Innovators Scholarship",
+    "provider": "MIT",
+    "location": "USA",
+    "amount": "Full Tuition + Housing",
+    "deadline": "2026-03-25",
+    "matchScore": 91,
+    "applyUrl": "https://example.com/apply",
+    "tags": ["Full Funding", "STEM"]
+  }
+]
